@@ -1,1 +1,21 @@
 /* your code */
+table{
+  width:80%;
+  
+  border-collapse: collapse;
+  border-radius: 10px;
+  background-color:rgb(83, 90, 84);
+  padding: 30px;
+  overflow: hidden;
+   color:white;
+
+}
+th{
+  background-color: rgb(7, 4, 14);
+  padding: 12px;
+  text-align: left;
+}
+td{
+  padding: 10px 12px;
+  border-bottom: 1px solid black;
+}
